@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📘 Student Grade Tracker</h1>
+
+    <form id="studentForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Student Name"
+            required
+        >
+
+        <input
+            type="number"
+            id="marks1"
+            placeholder="Subject 1 Marks"
+            min="0"
+            max="100"
+            required
+        >
+
+        <input
+            type="number"
+            id="marks2"
+            placeholder="Subject 2 Marks"
+            min="0"
+            max="100"
+            required
+        >
+
+        <input
+            type="number"
+            id="marks3"
+            placeholder="Subject 3 Marks"
+            min="0"
+            max="100"
+            required
+        >
+
+        <button type="submit">
+            Add Student
+        </button>
+
+    </form>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search Student..."
+    >
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>Name</th>
+            <th>Total</th>
+            <th>Average</th>
+            <th>Grade</th>
+            <th>Action</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody id="studentTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="api.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
